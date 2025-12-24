@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Recetario</title>
+    <meta charset="utf-8" />
+    <title>Recetario</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <h1>📖 Recetario</h1>
+
+    <input id="buscador" placeholder="Buscar receta...">
+    <button id="ordenar">🔤 Ordenar por nombre</button>
+    <button id="exportar">📤 Exportar recetario</button>
+
+    <button id="nueva">➕ Nueva receta</button>
+
+    <div id="formulario">
+        <input id="titulo" placeholder="Nombre de la receta">
+        <textarea id="ingredientes" placeholder="Ingredientes"></textarea>
+        <textarea id="preparacion" placeholder="Preparación"></textarea>
+        <textarea id="consideraciones" placeholder="Consideraciones / Tips (opcional)"></textarea>
+        <button id="guardar">Guardar</button>
+    </div>
+
+    <div id="lista"></div>
+    <button id="respaldar" style="opacity:0.8;">
+        💾 Respaldar recetario
+    </button>
+    <button id="importar" style="opacity:0.8;">
+        📥 Importar respaldo
+    </button>
+
+    <input type="file" id="archivoImportar" accept=".json" style="display:none;">
+
+    <p style="font-size:13px; color:#ddd;">
+        Importar un respaldo reemplaza todas las recetas actuales.
+    </p>
+
+    <p style="font-size:13px; color:#ddd;">
+        Este archivo sirve para guardar el recetario y pasarlo a otro celular.
+    </p>
+
+    <script src="app.js"></script>
+</body>
+</html>
